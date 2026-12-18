@@ -102,17 +102,6 @@ Local Kenyan crisis &amp; hotline referral | ███                          
   </p>
 </details>
 
-<h2>Repository structure</h2>
-
-<pre>
-├── data/
-│   ├── training_data.jsonl               # Original Zenodo file
-│   └── cleaned_sheng_mental_health.csv   # 198 deduplicated pairs with theme labels
-├── scripts/
-│   └── clean_dataset.py                  # Deduplication and keyword tagging script
-├── requirements.txt
-└── README.md
-</pre>
 
 <h2>Dataset citation &amp; licensing</h2>
 <p>
