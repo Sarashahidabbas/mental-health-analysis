@@ -18,7 +18,18 @@
   <li><strong>High-risk prompts trigger local Kenyan referrals.</strong> For suicidal thoughts, self-harm, grief, trauma, and domestic violence, the assistant directs users to specific Kenyan organizations, including Befrienders Kenya, Kenya Red Cross, Chiromo Mental Health, Amani Counseling Centre, Nairobi Women's Hospital GBVRC, Usikimye Kenya, and the 1195 GBV hotline.</li>
 </ul>
 
-<h2>Theme distribution (198 unique dialogue pairs)</h2>
+<h2>Repository structure</h2>
+
+<pre>
+├── scripts/
+│   └── clean_dataset.py                  # Deduplication and keyword tagging script
+├── blog_post.md                          # Long-form qualitative overview
+├── requirements.txt                      # Python dependencies
+├── training_data.jsonl                   # Original Zenodo dataset
+├── LICENSE
+└── README.md
+</pre>
+
 
 <table>
   <thead>
