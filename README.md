@@ -464,12 +464,12 @@ pip install -r requirements.txt
 
 Confirm that the dataset is available at the path expected by the preprocessing script.
 
-If the script expects `data/training_data.jsonl` and the file is stored in the repository root, create the directory and copy the file:
+If the script expects `training_data.jsonl` and the file is stored in the repository root, create the directory and copy the file:
 
 ```bash
 mkdir -p data
 
-cp training_data.jsonl data/training_data.jsonl
+cp training_data.jsonl
 ```
 
 Run the preprocessing script:
