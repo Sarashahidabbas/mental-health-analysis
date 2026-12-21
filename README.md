@@ -434,8 +434,6 @@ These extensions would support more rigorous computational and applied digital m
 
 ## 13. Repository Structure
 
-## 13. Repository Structure
-
 ```text
 mental-health-analysis/
 ├── .gitignore
