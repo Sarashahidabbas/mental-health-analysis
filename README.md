@@ -434,6 +434,9 @@ These extensions would support more rigorous computational and applied digital m
 
 ## 13. Repository Structure
 
+## 13. Repository Structure
+
+```text
 mental-health-analysis/
 ├── .gitignore
 ├── LICENSE
@@ -442,11 +445,8 @@ mental-health-analysis/
 ├── clean_dataset.py
 ├── requirements.txt
 └── training_data.jsonl
+```
 
-
-The directory structure should reflect the actual repository files. If the dataset is stored in a separate `data/` directory, update the structure and preprocessing paths accordingly.
-
----
 
 ## 14. Installation and Reproducibility
 
